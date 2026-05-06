@@ -1,0 +1,170 @@
+:root{
+  --bg:#0b0b11;
+  --panel:#11121a;
+  --txt:#f5f7fb;
+  --muted:#9aa3b2;
+  --accent:#e50914;
+  --radius:18px;
+}
+
+/* ========= Base ========= */
+body{
+  margin:0;
+  font-family:'Inter', Arial;
+  background:var(--bg);
+  color:var(--txt);
+  overflow-x:hidden;
+}
+
+/* ========= Header ========= */
+header{
+  text-align:center;
+  padding:25px 10px;
+}
+
+.logo{
+  font-size:26px;
+  font-weight:800;
+  letter-spacing:1px;
+}
+
+/* ========= Controls ========= */
+.controls{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin:10px 0 5px;
+}
+
+.controls button{
+  background:linear-gradient(180deg, var(--accent), #b20710);
+  border:none;
+  padding:10px 16px;
+  color:#fff;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:600;
+  transition:.2s;
+}
+
+.controls button:hover{
+  transform:translateY(-2px);
+}
+
+/* ========= Channels ========= */
+.channels{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+  padding:15px;
+}
+
+.channels button{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.08);
+  color:#fff;
+  padding:10px 14px;
+  border-radius:12px;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.channels button:hover{
+  background:rgba(255,255,255,0.12);
+}
+
+.channels button.active{
+  background:linear-gradient(180deg, var(--accent), #b20710);
+  box-shadow:0 10px 25px rgba(229,9,20,0.35);
+}
+
+/* ========= Player ========= */
+.player-box{
+  width:92%;
+  margin:20px auto;
+  height:70vh;
+  position:relative;
+
+  background:linear-gradient(180deg, #11121a, #0b0b11);
+  border:1px solid rgba(255,255,255,0.06);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:0 20px 60px rgba(0,0,0,0.5);
+}
+
+/* iframe */
+iframe{
+  width:100%;
+  height:100%;
+  border:none;
+}
+
+/* Loader */
+#loader{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.85);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:10;
+  font-weight:600;
+}
+
+/* ========= Fullscreen Cinema ========= */
+.player-box.fullscreen{
+  position:fixed;
+  inset:0;
+  width:100vw;
+  height:100vh;
+  border-radius:0;
+  z-index:99999;
+}
+
+/* Back button */
+#backBtn{
+  position:absolute;
+  top:15px;
+  left:15px;
+  z-index:100000;
+  background:rgba(0,0,0,0.6);
+  border:1px solid rgba(255,255,255,0.2);
+  color:white;
+  padding:10px 14px;
+  border-radius:10px;
+  cursor:pointer;
+  display:none;
+}
+
+.player-box.fullscreen #backBtn{
+  display:block;
+}
+
+
+.nav-bar{
+  display:flex;
+  gap:20px;
+  align-items:center;
+}
+
+.nav-link{
+  color:#aaa;
+  text-decoration:none;
+  font-weight:600;
+  padding:8px 14px;
+  border-radius:10px;
+  transition:0.2s;
+}
+
+.nav-link:hover{
+  color:#fff;
+  background:rgba(255,255,255,0.08);
+}
+
+/* 🔥 Active Tab */
+.nav-link.active{
+  color:#fff;
+  background:linear-gradient(180deg, #e50914, #b20710);
+  box-shadow:0 8px 20px rgba(229,9,20,0.35);
+}

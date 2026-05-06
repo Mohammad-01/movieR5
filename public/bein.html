@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>SPORT TV</title>
+<link rel="stylesheet" href="bein.css">
+</head>
+
+<body>
+
+<header>
+
+    <nav class="nav-bar">
+      <a href="bein.html" class="nav-link" id="nav-movies">Channels</a>
+  <a href="index.html" class="nav-link" id="nav-movies">Movies</a>
+  <a href="series.html" class="nav-link" id="nav-series">Series</a>
+</nav>
+
+  <div class="logo">Bein SPORT STREAM</div>
+</header>
+
+<!-- 🎮 CONTROLS -->
+<div class="controls">
+  <button onclick="toggleFullScreen()">⛶ Full Screen</button>
+</div>
+
+<!-- 📺 CHANNELS -->
+<div class="channels">
+  <button onclick="play(91,this)">beIN 1</button>
+  <button onclick="play(92,this)">beIN 2</button>
+  <button onclick="play(93,this)">beIN 3</button>
+  <button onclick="play(94,this)">beIN 4</button>
+  <button onclick="play(95,this)">beIN 5</button>
+  <button onclick="play(96,this)">beIN 6</button>
+  <button onclick="play(97,this)">beIN 7</button>
+  <button onclick="play(98,this)">beIN 8</button>
+  <button onclick="play(99,this)">beIN 9</button>
+</div>
+
+<!-- 🎬 PLAYER -->
+<div class="player-box">
+
+  
+  <button id="backBtn" onclick="toggleFullScreen()">← Back</button>
+
+  <div id="loader">جارٍ التحميل...</div>
+
+  <iframe id="player"></iframe>
+
+</div>
+
+<script src="bein.js"></script>
+</body>
+</html>
